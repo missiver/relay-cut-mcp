@@ -1,0 +1,17 @@
+{
+  "name": "relay-cut",
+  "displayName": "Relay Cut",
+  "version": "0.1.0",
+  "description": "A free video editor that Claude can drive: cut, caption, mix, grade and export on the Relay Cut timeline while you watch. Needs the free Relay Cut app (Windows and Mac).",
+  "author": {
+    "name": "Missiver",
+    "url": "https://relaycut.ai"
+  },
+  "homepage": "https://relaycut.ai",
+  "repository": "https://github.com/missiver/relay-cut-mcp",
+  "license": "MIT",
+  "keywords": ["video", "video-editor", "captions", "mcp", "relay-cut"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://github.com/missiver/relay-cut-mcp#readme",
+  "supportUrl": "https://github.com/missiver/relay-cut-mcp/issues"
+}

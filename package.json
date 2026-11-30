@@ -1,0 +1,44 @@
+{
+  "name": "relay-cut-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Relay Cut, the desktop video editor your agent can drive. Starts the agent server of the Relay Cut app installed on this computer.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "relay-cut-mcp": "bin/relay-cut-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "mcpName": "ai.relaycut/relay-cut",
+  "homepage": "https://relaycut.ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/missiver/relay-cut-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/missiver/relay-cut-mcp/issues"
+  },
+  "author": "Missiver",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "relay-cut",
+    "video-editor",
+    "video-editing",
+    "claude",
+    "codex",
+    "ai-agents"
+  ],
+  "scripts": {
+    "test": "node --test test/locate.test.mjs test/not-installed.test.mjs test/main.test.mjs test/release.test.mjs",
+    "prepublishOnly": "node tools/check-release.mjs"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.relaycut/relay-cut",
+  "title": "Relay Cut",
+  "description": "Drive the Relay Cut desktop video editor: timeline edits, captions, sound, color and export.",
+  "version": "0.1.0",
+  "websiteUrl": "https://relaycut.ai",
+  "repository": {
+    "url": "https://github.com/missiver/relay-cut-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "relay-cut-mcp",
+      "version": "0.1.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "RELAY_CUT_APP",
+          "description": "The Relay Cut app, when it is not in a standard place (Windows: Relay Cut.exe or its folder; Mac: Relay Cut.app). Optional.",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "filepath"
+        }
+      ]
+    }
+  ]
+}

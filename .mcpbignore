@@ -1,0 +1,9 @@
+test/
+tools/
+skills/
+.claude-plugin/
+.mcp.json
+Dockerfile
+glama.json
+server.json
+PUBLISHING.md

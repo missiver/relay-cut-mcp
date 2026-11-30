@@ -1,0 +1,14 @@
+{
+  "name": "relay-cut",
+  "description": "Relay Cut, the free desktop video editor your agent can drive, as a Claude Code plugin.",
+  "owner": {
+    "name": "Missiver"
+  },
+  "plugins": [
+    {
+      "name": "relay-cut",
+      "source": "./",
+      "description": "A free video editor that Claude can drive. Needs the free Relay Cut app (Windows and Mac)."
+    }
+  ]
+}

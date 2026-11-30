@@ -1,0 +1,48 @@
+{
+  "manifest_version": "0.3",
+  "name": "relay-cut",
+  "display_name": "Relay Cut",
+  "version": "0.1.0",
+  "description": "Drive the Relay Cut desktop video editor: timeline edits, captions, sound, color and export.",
+  "long_description": "Relay Cut is a free timeline video editor for Windows and Mac that your agent can drive. This extension starts the agent server of the Relay Cut app installed on this computer, so your agent can cut, caption, mix, grade and export while you watch every change land on the timeline. Needs the free Relay Cut app: https://relaycut.ai",
+  "author": {
+    "name": "Missiver",
+    "url": "https://relaycut.ai"
+  },
+  "homepage": "https://relaycut.ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/missiver/relay-cut-mcp"
+  },
+  "support": "https://github.com/missiver/relay-cut-mcp/issues",
+  "icon": "icon.png",
+  "license": "MIT",
+  "keywords": ["video", "video editor", "captions", "timeline", "relay cut"],
+  "server": {
+    "type": "node",
+    "entry_point": "bin/relay-cut-mcp.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/bin/relay-cut-mcp.mjs"],
+      "env": {
+        "RELAY_CUT_APP": "${user_config.relay_cut_app}"
+      }
+    }
+  },
+  "user_config": {
+    "relay_cut_app": {
+      "type": "string",
+      "title": "Relay Cut app (optional)",
+      "description": "Only if Relay Cut is not in a standard place: the full path to Relay Cut.exe (Windows) or Relay Cut.app (Mac). Leave empty to find it automatically.",
+      "required": false,
+      "default": ""
+    }
+  },
+  "tools_generated": true,
+  "compatibility": {
+    "platforms": ["darwin", "win32"],
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  }
+}
