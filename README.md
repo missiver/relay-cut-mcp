@@ -1,5 +1,7 @@
 # Relay Cut MCP server
 
+[![Relay Cut MCP server](https://glama.ai/mcp/servers/missiver/relay-cut-mcp/badges/score.svg)](https://glama.ai/mcp/servers/missiver/relay-cut-mcp)
+
 Drive the Relay Cut desktop video editor: timeline edits, captions, sound, color and export.
 
 [Relay Cut](https://relaycut.ai) is a free timeline video editor for Windows and Mac that your AI agent can drive. Ask Claude, Codex or any MCP client for the edit. You watch every cut, caption and keyframe land on the timeline, labeled with the agent that made it, and you can take over or undo at any time.
